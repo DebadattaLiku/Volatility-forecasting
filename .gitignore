@@ -19,3 +19,7 @@ pip-delete-this-directory.txt
 
 # IDE files
 .vscode/
+
+*.zip
+data_visualization report latex.zip
+Volatility_Forecasting presentation latex.zip
